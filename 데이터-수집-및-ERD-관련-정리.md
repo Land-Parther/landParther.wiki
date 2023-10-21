@@ -1,3 +1,6 @@
+# ERD
+https://drive.google.com/file/d/1CNxjA7yCUFfiKfF1rMZAjb8SycFKj8AR/view?usp=sharing
+
 # 매매
 https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EB%A7%A4%EB%A7%A4&brm=&svcType=&instt=&recmSe=N&conditionType=init&extsn=&kwrdArray=
 
